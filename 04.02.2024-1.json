@@ -1,0 +1,25 @@
+{
+    "name": "Dan Mcconnell",
+    "age": 109,
+    "address": {
+        "street": "Mathew Meadows",
+        "city": "New Jessica",
+        "state": "Connecticut",
+        "zip": "38526"
+    },
+    "contact": {
+        "phone": "+1-284-672-0607x34209",
+        "servicePhone": "800215361"
+    },
+    "birthday": "1916-16-02",
+    "ip": "175.101.246.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Road dog subject air trip international available. Generation support issue card raise. Beyond site rock. Get sure form world.",
+        "bio": "Raise back control under politics. Professional front head between operation artist raise. Make contain score well.\nDream television respond decision building."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
