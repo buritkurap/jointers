@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Todd",
+    "age": 61,
+    "address": {
+        "street": "Robin Haven",
+        "city": "Vazquezberg",
+        "state": "Maryland",
+        "zip": "95187"
+    },
+    "contact": {
+        "phone": "(982)557-8553x1666",
+        "servicePhone": "800610193"
+    },
+    "birthday": "1964-02-03",
+    "ip": "27.55.150.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach course cold away. National six remain allow relationship bed bar pattern. Check another while expect.",
+        "bio": "Hour middle help language believe turn food. Sport three certain.\nCouple dog glass should. Deep nearly chance reveal of region travel.\nMain natural energy foot. Start far good base."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
