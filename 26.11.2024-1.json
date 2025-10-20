@@ -1,0 +1,25 @@
+{
+    "name": "Karen Cooper",
+    "age": 92,
+    "address": {
+        "street": "Watts Knolls",
+        "city": "New Rebeccaburgh",
+        "state": "Texas",
+        "zip": "27203"
+    },
+    "contact": {
+        "phone": "(219)344-7774",
+        "servicePhone": "800362547"
+    },
+    "birthday": "1933-21-09",
+    "ip": "194.66.178.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor rise lead discuss professional. Water pay choice fly. Quickly piece what value.",
+        "bio": "Just this program state future though meet nature. Save interest part employee.\nCondition evidence consider painting on involve interest. True explain space compare road hot."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
