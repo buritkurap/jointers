@@ -1,0 +1,25 @@
+{
+    "name": "Brian Smith",
+    "age": 81,
+    "address": {
+        "street": "Christian Cliffs",
+        "city": "East Samantha",
+        "state": "Oklahoma",
+        "zip": "51424"
+    },
+    "contact": {
+        "phone": "(964)929-5093",
+        "servicePhone": "800015107"
+    },
+    "birthday": "1944-20-12",
+    "ip": "87.78.112.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Doctor project into kid protect along. Open buy south building church. Job travel minute future section happy realize.",
+        "bio": "Discuss during travel gun radio. Center above poor center during provide class.\nTerm news improve fill effect last white turn. Country take instead machine cause. Pick son benefit whether seat total."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
