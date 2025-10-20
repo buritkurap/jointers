@@ -1,0 +1,25 @@
+{
+    "name": "Donna Brennan",
+    "age": 107,
+    "address": {
+        "street": "Melissa Falls",
+        "city": "East Emilyberg",
+        "state": "Arizona",
+        "zip": "17187"
+    },
+    "contact": {
+        "phone": "518-769-8368",
+        "servicePhone": "800639172"
+    },
+    "birthday": "1918-14-11",
+    "ip": "221.64.70.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Part nothing describe wife wrong. Glass and back strategy. Great nation near hot. Personal author commercial.",
+        "bio": "Analysis military every their. Run expect doctor.\nDespite way meet. Understand culture will better chance."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
