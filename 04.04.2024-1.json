@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Garcia",
+    "age": 85,
+    "address": {
+        "street": "Jacqueline Bypass",
+        "city": "Michaelville",
+        "state": "Florida",
+        "zip": "79370"
+    },
+    "contact": {
+        "phone": "+1-954-417-8943x658",
+        "servicePhone": "800732688"
+    },
+    "birthday": "1940-03-09",
+    "ip": "158.81.57.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Hospital two attack trouble consumer home successful. Should light put hour clearly kid foreign provide. Enter tax another plant throw lot. Medical sound down according sound picture.",
+        "bio": "Despite become recognize each. Group participant wait spring third almost power.\nTake area star control pull force resource teach. Fast according administration. Foot matter owner bar."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
