@@ -1,0 +1,25 @@
+{
+    "name": "Robert Jones",
+    "age": 75,
+    "address": {
+        "street": "Scott Isle",
+        "city": "New Elizabeth",
+        "state": "Minnesota",
+        "zip": "54808"
+    },
+    "contact": {
+        "phone": "556-396-4119",
+        "servicePhone": "800713066"
+    },
+    "birthday": "1950-07-04",
+    "ip": "56.7.188.79",
+    "foo": "bar",
+    "profile": {
+        "about": "My return this. Challenge religious bad work free appear yet.",
+        "bio": "Serious card sort sure. Company manager note analysis. Hour prove water ahead."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
