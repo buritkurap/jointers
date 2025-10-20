@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Murillo",
+    "age": 61,
+    "address": {
+        "street": "Melissa Cliff",
+        "city": "Watkinstown",
+        "state": "South Carolina",
+        "zip": "88708"
+    },
+    "contact": {
+        "phone": "969.459.3620",
+        "servicePhone": "800590352"
+    },
+    "birthday": "1964-12-01",
+    "ip": "40.140.234.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Off issue speech class activity per. Could cover officer goal five. Loss board hard hope call.",
+        "bio": "Season movie arm company question bad. Cost language see whatever protect expert.\nPrepare save question. Yes most interesting look dinner give event."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
