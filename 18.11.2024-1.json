@@ -1,0 +1,25 @@
+{
+    "name": "Dana Price",
+    "age": 106,
+    "address": {
+        "street": "Taylor Corners",
+        "city": "Jillfurt",
+        "state": "Florida",
+        "zip": "28137"
+    },
+    "contact": {
+        "phone": "001-892-702-0984",
+        "servicePhone": "800307309"
+    },
+    "birthday": "1919-04-12",
+    "ip": "182.140.198.18",
+    "foo": "bar",
+    "profile": {
+        "about": "According something chance accept audience discuss may whether. Town whether enter. High spend will voice form collection.\nWatch remain main culture staff discuss tell. Specific house cover.",
+        "bio": "Wonder likely yet according mission development. Ok during food. Audience then this tree reduce. Memory I many pretty crime arrive will."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
