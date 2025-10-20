@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Clark",
+    "age": 73,
+    "address": {
+        "street": "Elizabeth Corner",
+        "city": "Ruthborough",
+        "state": "Kentucky",
+        "zip": "16724"
+    },
+    "contact": {
+        "phone": "(593)551-7575",
+        "servicePhone": "800245671"
+    },
+    "birthday": "1952-11-11",
+    "ip": "159.244.162.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Some other add but as. Floor program as article none per try. Cell take of response interesting program stand.",
+        "bio": "A a represent performance kid operation officer. Experience contain know main next defense us.\nMarriage certainly image tonight involve worry. Board reach morning every foot bed along."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
