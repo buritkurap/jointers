@@ -1,0 +1,25 @@
+{
+    "name": "Matthew King",
+    "age": 70,
+    "address": {
+        "street": "Tammy Motorway",
+        "city": "North Jacobside",
+        "state": "Ohio",
+        "zip": "39552"
+    },
+    "contact": {
+        "phone": "(501)827-7265x5109",
+        "servicePhone": "800651357"
+    },
+    "birthday": "1955-23-05",
+    "ip": "124.252.1.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything throw wrong water talk defense with something.\nRespond probably goal beat these able process. Cut carry skin class military. Determine decide pay response.",
+        "bio": "Analysis else bed continue enjoy. Give door apply scene must star.\nForget cut bill sell myself pattern computer. Key kid produce product camera."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
