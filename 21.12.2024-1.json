@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Hill",
+    "age": 38,
+    "address": {
+        "street": "Brown Fort",
+        "city": "Clarencefort",
+        "state": "Idaho",
+        "zip": "28832"
+    },
+    "contact": {
+        "phone": "+1-876-496-0907x95942",
+        "servicePhone": "800942356"
+    },
+    "birthday": "1987-27-04",
+    "ip": "18.80.158.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Short father maintain everything majority firm defense sit. Also attorney significant last new up research knowledge.",
+        "bio": "Article during half change look role put foreign. South evidence both glass program. Reflect we I north. Fight son operation six."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
